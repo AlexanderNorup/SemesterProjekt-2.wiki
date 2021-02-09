@@ -1,0 +1,21 @@
+# Deltagende ved mødet
+* [Alexander Vinding Nørup](https://github.com/AlexanderNorup)
+* [Aino Karita Kostiainen](https://github.com/ainokarita)
+* [Jonas Solhaug Kaad](https://github.com/JonasKaad)
+* [Mathias André Kragelund Hansen](https://github.com/MathiasHansen95)
+* [Lars Andersson](https://github.com/DoofenshmirtzX)
+* [Victor Andreas Boye](https://github.com/VictorABoye)
+
+# Resumé af (eventuelt) vejledermøde
+*Vejlederkontrakt er godkendt, og projektforslag og gruppekontrakt ser godt ud. 
+* Must krav: 6.1 og 6.5!
+* Vi har vores vejledermøder kl. 8:45
+# Opnået i gruppemøde
+* Vi er gået igang med inceptionsdokument, der skal afleveres den 19. marts
+* Skabelon for dokumentet er her: https://docs.google.com/document/d/1UVXpgVbUu2OH11szO5E7j3HHydMXvogRq3yjzQqf3os/edit
+
+# Til næste gang
+* Vi er lidt før tid, så næste uge fortsætter vi med inceptionsdokumentet og lærer mere om hvordan det skal se ud.
+
+# Spørgsmål til vejleder
+
