@@ -19,3 +19,4 @@
 
 # Spørgsmål til vejleder
 * Vi har lavet udkast til problemformuleringer. Please hjælp. 
+* VI har lavet et Problemtræ.. - Er det ikke flot? - eller hvad?
