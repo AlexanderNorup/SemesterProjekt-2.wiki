@@ -7,7 +7,7 @@
 * [Victor Andreas Boye](https://github.com/VictorABoye)
 
 # Resumé af (eventuelt) vejledermøde
-*Vejlederkontrakt er godkendt, og projektforslag og gruppekontrakt ser godt ud. 
+* Vejlederkontrakt er godkendt, og projektforslag og gruppekontrakt ser godt ud. 
 * Must krav: 6.1 og 6.5!
 * Vi har vores vejledermøder kl. 8:45
 # Opnået i gruppemøde
