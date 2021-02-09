@@ -12,7 +12,7 @@
 * Vi har vores vejledermøder kl. 8:45
 # Opnået i gruppemøde
 * Vi er gået igang med inceptionsdokument, der skal afleveres den 19. marts
-* Skabelon for dokumentet er her: https://docs.google.com/document/d/1UVXpgVbUu2OH11szO5E7j3HHydMXvogRq3yjzQqf3os/edit
+* Skabelon for dokumentet er her: https://docs.google.com/document/d/1UVXpgVbUu2OH11szO5E7j3HHydMXvogRq3yjzQqf3os/edit og vi skriver dokumentet i LateX.
 
 # Til næste gang
 * Vi er lidt før tid, så næste uge fortsætter vi med inceptionsdokumentet og lærer mere om hvordan det skal se ud.
