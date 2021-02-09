@@ -18,4 +18,4 @@
 * Vi er lidt før tid, så næste uge fortsætter vi med inceptionsdokumentet og lærer mere om hvordan det skal se ud.
 
 # Spørgsmål til vejleder
-
+* Vi har lavet udkast til problemformuleringer. Please hjælp. 
