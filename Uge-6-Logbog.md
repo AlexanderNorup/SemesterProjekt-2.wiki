@@ -10,7 +10,8 @@
 * Vejlederkontrakt er godkendt, og projektforslag og gruppekontrakt ser godt ud. 
 * Must krav: 6.1 og 6.5!
 * Vi har vores vejledermøder kl. 8:45
-# Opnået i gruppemøde
+
+# Opnået
 * Vi er gået igang med inceptionsdokument, der skal afleveres den 19. marts
 * Skabelon for dokumentet er her: https://docs.google.com/document/d/1UVXpgVbUu2OH11szO5E7j3HHydMXvogRq3yjzQqf3os/edit og vi skriver dokumentet i LateX.
 
