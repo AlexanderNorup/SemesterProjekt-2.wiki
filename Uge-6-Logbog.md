@@ -25,3 +25,4 @@
 * Processdokument(er)? - Er det bare et fancy ord for bilag?
 * Var vejlederkontrakt accepteret?
 * Kravspecifikation
+* Resurser - (Arbejdstidsindsats uge for uge og alt i alt), skal vi bare referere til vores Logbog her?
