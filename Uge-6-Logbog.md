@@ -12,9 +12,12 @@
 * Vi har vores vejledermøder kl. 8:45
 
 # Opnået
+### Tirsdag
 * Vi er gået igang med inceptionsdokument, der skal afleveres den 19. marts
 * Skabelon for dokumentet er her: https://docs.google.com/document/d/1UVXpgVbUu2OH11szO5E7j3HHydMXvogRq3yjzQqf3os/edit og vi skriver dokumentet i LateX.
-
+### Fredag
+* Vi har diskuteret vores Belbin roller, og lavet en plan for vores teamroller. 
+* Vi har fortsattet 
 # Til næste gang
 * Vi er lidt før tid, så næste uge fortsætter vi med inceptionsdokumentet og lærer mere om hvordan det skal se ud.
 
