@@ -24,3 +24,4 @@
 * Hvordan og hvorledes med afgrænsninger: Er er okay man siger "nice to have" med nogle ting. Og er det ligeledes okay man udelader 6.6, eller "trækker det ned"? 
 * Processdokument(er)? - Er det bare et fancy ord for bilag?
 * Var vejlederkontrakt accepteret?
+* Kravspecifikation
