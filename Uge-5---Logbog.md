@@ -7,6 +7,7 @@
 * [Victor Andreas Boye](https://github.com/VictorABoye)
 
 # Resumé af (eventuelt) vejledermøde
+Intet vejledermøde i første uge.
 
 # Opnået
 Vi har lavet vejlederkontrakt, gruppekontrakt og projektforslag og sendt dem til vejlederen for godkendelse. 
