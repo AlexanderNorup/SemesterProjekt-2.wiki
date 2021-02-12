@@ -1,6 +1,6 @@
 Welcome to the SemesterProjekt-2 wiki!
 
-Følgende skriver logbog i følgende uger:´
+Følgende skriver logbog i følgende uger:
 
 # 📖✍
 
