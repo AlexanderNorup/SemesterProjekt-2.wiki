@@ -18,7 +18,15 @@
 7. rettelse på underspørgsmål
 
 # Opnået
+skrevet risci afsnit og resourcer
+rettelser af problemtræ, underspørgsmål, og problemformulering
 
 # Til næste gang
+kig på metode og elborationsfasen
+udfyld datanormalisering i risici afsnit
+kig på faglig vidensgrundlag
+
 
 # Spørgsmål til vejleder
+
+er det nødvendigt at have alt i alt timer i ressourcer
