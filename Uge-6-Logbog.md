@@ -17,14 +17,16 @@
 * Skabelon for dokumentet er her: https://docs.google.com/document/d/1UVXpgVbUu2OH11szO5E7j3HHydMXvogRq3yjzQqf3os/edit og vi skriver dokumentet i LateX.
 ### Fredag
 * Vi har diskuteret vores Belbin roller, og lavet en plan for vores teamroller. 
-* Vi har fortsattet 
+* Vi har fortsattet med at skrive inceptionsdokumentet, især kravspecifikation
+* Vi har delegeret uger for logbog skrivning.
+* 
 # Til næste gang
 * Vi er lidt før tid, så næste uge fortsætter vi med inceptionsdokumentet og lærer mere om hvordan det skal se ud.
 
 # Spørgsmål til vejleder
 * Vi har lavet udkast til problemformuleringer. Please hjælp. 
 * Vi har lavet et Problemtræ.. - Er det ikke flot? - eller hvad?
-* Hvordan og hvorledes med afgrænsninger: Er er okay man siger "nice to have" med nogle ting. Og er det ligeledes okay man udelader 6.6, eller "trækker det ned"? 
+* Hvordan og hvorledes med afgrænsninger: Er der okay man siger "nice to have" med nogle ting. Og er det ligeledes okay man udelader 6.6, eller "trækker det ned"? 
 * Processdokument(er)? - Er det bare et fancy ord for bilag?
 * Var vejlederkontrakt accepteret?
 * Kravspecifikation
