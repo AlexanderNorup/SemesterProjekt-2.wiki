@@ -1,4 +1,4 @@
-Deltagende ved mødet
+# Deltagende ved mødet
 
     Alexander Vinding Nørup
     Aino Karita Kostiainen
@@ -7,7 +7,7 @@ Deltagende ved mødet
     Lars Andersson
     Victor Andreas Boye
 
-Resumé af (eventuelt) vejledermøde
+# Resumé af (eventuelt) vejledermøde
 
 1. ressourcer var f.eks. hvor meget arbejdstids der bliver lagt i om ugen, og lidt om belbin roller
 2. Processdokumenter var bilag
@@ -17,7 +17,8 @@ Resumé af (eventuelt) vejledermøde
 6. Krav specifikation var topdollar god
 7. rettelse på underspørgsmål
 
-Opnået
+# Opnået
 
-Til næste gang
-Spørgsmål til vejleder
+# Til næste gang
+
+# Spørgsmål til vejleder
