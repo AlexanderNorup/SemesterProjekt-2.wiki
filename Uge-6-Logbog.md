@@ -19,7 +19,7 @@
 * Vi har diskuteret vores Belbin roller, og lavet en plan for vores teamroller. 
 * Vi har fortsattet med at skrive inceptionsdokumentet, især kravspecifikation
 * Vi har delegeret uger for logbog skrivning.
-* 
+* Spm sendt til vejleder.
 # Til næste gang
 * Vi er lidt før tid, så næste uge fortsætter vi med inceptionsdokumentet og lærer mere om hvordan det skal se ud.
 
