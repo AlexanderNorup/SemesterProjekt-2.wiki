@@ -29,7 +29,7 @@
 * Udfylde datanormalisering i risici afsnit
 * Kigge på faglig vidensgrundlag
 ### (til Mandag)
-*Vidensgrundlag
+* Vidensgrundlag
 
 
 # Spørgsmål til vejleder
