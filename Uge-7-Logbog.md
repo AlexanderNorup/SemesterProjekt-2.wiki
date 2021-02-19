@@ -22,6 +22,9 @@
 * Rettelser af problemtræ, underspørgsmål, og problemformulering
 ### Fredag
 * Vi har skrevet risici afsnittet færdigt.
+* Vi har skrevet om metoder
+* Vi har skrevet lidt om det faglige vidensgrundlag
+* Vi har lavet et meget simpelt udkast til et forslag til en datanase
 
 # Til næste gang
 ### (Til Fredag)
