@@ -34,5 +34,6 @@
 
 # Spørgsmål til vejleder
 
-- er det nødvendigt at have alt i alt timer i ressourcer
-- Hvor længe må vores inceptionsdokument være
+* Er det nødvendigt at have alt i alt timer i ressourcer
+* Hvor langt må vores inceptionsdokument være
+* Hvad skal vi gøre med det Faglige vidensgrundlag?
