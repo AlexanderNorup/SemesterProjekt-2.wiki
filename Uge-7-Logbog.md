@@ -34,4 +34,5 @@
 
 # Spørgsmål til vejleder
 
-er det nødvendigt at have alt i alt timer i ressourcer
+- er det nødvendigt at have alt i alt timer i ressourcer
+- Hvor længe må vores inceptionsdokument være
