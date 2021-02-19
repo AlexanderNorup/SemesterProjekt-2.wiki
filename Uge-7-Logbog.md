@@ -17,13 +17,17 @@
 7. rettelse på underspørgsmål
 
 # Opnået
-skrevet risci afsnit og resourcer
-rettelser af problemtræ, underspørgsmål, og problemformulering
+### Tirsdag
+* Skrevet risci afsnit og resourcer
+* Rettelser af problemtræ, underspørgsmål, og problemformulering
+### Fredag
+* Vi har skrevet risici afsnittet færdigt.
 
 # Til næste gang
-kig på metode og elborationsfasen
-udfyld datanormalisering i risici afsnit
-kig på faglig vidensgrundlag
+### (Til Fredag)
+* Kigge på metode og elborationsfasen
+* Udfylde datanormalisering i risici afsnit
+* Kigge på faglig vidensgrundlag
 
 
 # Spørgsmål til vejleder
