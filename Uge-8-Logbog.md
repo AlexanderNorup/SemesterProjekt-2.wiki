@@ -26,4 +26,4 @@
 # Til næste gang
 
 # Spørgsmål til vejleder
-
+* Hvordan skal vi egentlig bruge Scrum? Skal vi skrive på der er en som er Scrum master, product owner osv.?
