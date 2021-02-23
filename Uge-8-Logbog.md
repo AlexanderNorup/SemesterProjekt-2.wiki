@@ -9,10 +9,10 @@
 # Resumé af (eventuelt) vejledermøde
 * Der kommer svar senere på krav til længden af inceptionsdokument
 * Vi skal give et slag på tasken ift. arbejdstimer, f.eks. skrive vi regner med at bruge 15 timer hver uge. Dog skal vi nå mindst 250 timer
-* Faglig vidensgrundlag - Vi kan skrive om 
-* Scrum
-* * UP
-* * OOP (ift. krav eller klasser) & databaser (f.eks. normalisering) er bedst gemt til senere (ikke inceptionsdokument)
+* Faglig vidensgrundlag - Vi kan skrive om:
+  * Scrum
+  * UP
+  * OOP (ift. krav eller klasser) & databaser (f.eks. normalisering) er bedst gemt til senere (ikke inceptionsdokument)
 * Iteration 1 og iteration 2 er UP iterationer og inde i dem kan vi have sprints
 * Inception er opstarten til elaberation og sætter rammen for projektet. (Finder use cases, krav, risici
 * Rapportskriving i UP er op til os, kunne gøres som en del af sprints hvor man tager et par artefakter med
