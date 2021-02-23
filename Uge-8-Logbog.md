@@ -22,8 +22,12 @@
 * Afgrænsning: Skrive vi har afgrænset os til TV2's produkt case. Afgrænse os til at det er en prototype vi laver, ikke et fuldt system
 
 # Opnået
+* Der er blevet lavet videre på kravspecifikation og dertil lavet en brugsmønstermodel
+* Der er blevet skrevet om afgrænsning ift. tv2 case og prototype
+* Foretaget rettelser i metode afsnit ift. UP & Scrum
 
 # Til næste gang
+* Kigge på prioritering & faglig vidensgrundlag
 
 # Spørgsmål til vejleder
 * Hvordan skal vi egentlig bruge Scrum? Skal vi skrive på der er en som er Scrum master, product owner osv.?
