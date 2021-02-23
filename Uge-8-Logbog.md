@@ -22,6 +22,7 @@
 * Afgrænsning: Skrive vi har afgrænset os til TV2's produkt case. Afgrænse os til at det er en prototype vi laver, ikke et fuldt system
 
 # Opnået
+### Tirsdag
 * Der er blevet lavet videre på kravspecifikation og dertil lavet en brugsmønstermodel
 * Der er blevet skrevet om afgrænsning ift. tv2 case og prototype
 * Foretaget rettelser i metode afsnit ift. UP & Scrum
