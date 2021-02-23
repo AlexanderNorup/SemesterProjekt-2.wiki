@@ -27,3 +27,4 @@
 
 # Spørgsmål til vejleder
 * Hvordan skal vi egentlig bruge Scrum? Skal vi skrive på der er en som er Scrum master, product owner osv.?
+* I vores MoSCoW model skal vi så skrive "W'et" som Want som Lone har skrevet i et powerpoint, eller skal vi bruge "Won't have", "will not have" som der skrives alle andre steder?
