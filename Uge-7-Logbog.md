@@ -31,7 +31,7 @@
 * Kigge på metode og elborationsfasen
 * Udfylde datanormalisering i risici afsnit
 * Kigge på faglig vidensgrundlag
-### (til Mandag)
+### (til Tirsdag)
 * Vidensgrundlag
 
 
