@@ -32,7 +32,10 @@
 * Der er blevet lavet faglig vidensgrundlag
 
 # Til næste gang
+### (Til Fredag)
 * Kigge på prioritering & faglig vidensgrundlag
+
+### (Til Tirsdag)
 
 # Spørgsmål til vejleder
 * Hvordan skal vi egentlig bruge Scrum i semesterprojeket? Skal vi skrive på der er en som er Scrum master, product owner osv., og hvordan skal det integreres med projektet?
