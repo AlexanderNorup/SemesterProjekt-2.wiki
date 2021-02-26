@@ -27,6 +27,10 @@
 * Der er blevet skrevet om afgrænsning ift. tv2 case og prototype
 * Foretaget rettelser i metode afsnit ift. UP & Scrum
 
+### Torsdag
+* Der er blevet lavet prioritering
+* Der er blevet lavet faglig vidensgrundlag
+
 # Til næste gang
 * Kigge på prioritering & faglig vidensgrundlag
 
