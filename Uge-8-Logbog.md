@@ -34,3 +34,4 @@
 * Hvordan skal vi egentlig bruge Scrum? Skal vi skrive på der er en som er Scrum master, product owner osv.?
 * I vores MoSCoW model skal vi så skrive "W'et" som Want som Lone har skrevet i et powerpoint, eller skal vi bruge "Won't have", "will not have" som der skrives alle andre steder?
 * I vores MoSCoW model hvordan vil du have vi skal sætte tabellen op? Skal vi sortere ud fra id U1/U2/U3 og så F1/F2 osv. Eller vil du have dem sorteret ud fra om de har M/S/C/W som prioritet? Se vedhæftet fil
+* Vil du læse vores prioriterings afsnit igennem, har vi forstået det rigtig ift. MoSCoW modellen og begrundelserne?
