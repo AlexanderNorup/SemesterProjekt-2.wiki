@@ -31,7 +31,8 @@
 * Kigge på prioritering & faglig vidensgrundlag
 
 # Spørgsmål til vejleder
-* Hvordan skal vi egentlig bruge Scrum? Skal vi skrive på der er en som er Scrum master, product owner osv.?
-* I vores MoSCoW model skal vi så skrive "W'et" som Want som Lone har skrevet i et powerpoint, eller skal vi bruge "Won't have", "will not have" som der skrives alle andre steder?
+* Hvordan skal vi egentlig bruge Scrum i semesterprojeket? Skal vi skrive på der er en som er Scrum master, product owner osv., og hvordan skal det integreres med projektet?
+* I ’MoSCoW’ modellen ved vi at M står for ”Must have”, S står for ”Should have”, C står for ”Could have”. Men hvad står W for? Nogle steder har du skrevet det står for ”Want to have”. Men andre steder står der det betyder ”Wont have” eller ”Will not have”. – hvilket er lidt en forskel for betydning. Så hvad for en er rigtig?
 * I vores MoSCoW model hvordan vil du have vi skal sætte tabellen op? Skal vi sortere ud fra id U1/U2/U3 og så F1/F2 osv. Eller vil du have dem sorteret ud fra om de har M/S/C/W som prioritet? Se vedhæftet fil
 * Vil du læse vores prioriterings afsnit igennem, har vi forstået det rigtig ift. MoSCoW modellen og begrundelserne?
+* Hvor langt må inceptionsdokumentet maks være?
