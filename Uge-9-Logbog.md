@@ -42,6 +42,6 @@ Efter dette starter grupperne med deres spørgsmål
 
 # Opnået
 ### Tirsdag
-
-
+* Har lavet detaljeret brugsmønstermodel for U01 og
+* Har Opdateret MoSCoW model så den er letter at navigere 
 ### Fredag
