@@ -45,3 +45,11 @@ Efter dette starter grupperne med deres spørgsmål
 * Har lavet detaljeret brugsmønstermodel for U01 og U02
 * Har Opdateret MoSCoW model så den er letter at navigere 
 ### Fredag
+
+# Til næste gang
+### (Til Fredag)
+* Lave en detaljerede beskrivelser til Brugsmønster + konklusion
+
+### (Til Tirsdag)
+
+# Spørgsmål til vejleder
