@@ -25,12 +25,11 @@ Support (log hvem der har været i systemet)
 Efter dette starter grupperne med deres spørgsmål  
 
 * Vi har fået nogle krav 6.9 – opsummering af tal (number af credits)  
-Svar – der er nogle producenter som grupperede hvor mange udsendelser de lagde op, eller hvis man dykker ned i credits delen kunne man se hvor mange det er af f.eks. lydmænd  
+**Svar** – der er nogle producenter som grupperede hvor mange udsendelser de lagde op, eller hvis man dykker ned i credits delen kunne man se hvor mange det er af f.eks. lydmænd  
 * I skriver i godt kunne tænke man kunne se nyligt sendte programmer, hvordan tænker i det skulle integreres? Med EPG? 
-Svar – interne service som vil kunne spørge en rest service også gemme den information den har brug for hvori man så kan lave en hurtig og nem GUI – i ville kunne simulere det ved brug a json eller xml filer 
+**Svar** – interne service som vil kunne spørge en rest service også gemme den information den har brug for hvori man så kan lave en hurtig og nem GUI – i ville kunne simulere det ved brug a json eller xml filer 
 * Kategorisering af de programmer der bliver sendt ind i forhold til nogle nøglepunkter som man kan bruge til at søge efter – og om der er nogle standard kategorisering som TV 2 gerne vil se afspejlet   
-
-Svar – Det har katagorisereing de gerne vil have og dem kan de sende 
+**Svar** – Det har katagorisereing de gerne vil have og dem kan de sende 
 
 # Resumé af (eventuelt) vejledermøde
 * Hvordan kommer man arbejde vider med de artifacter fra inceptionen og derudover kunne man kigge på ”scrum buts” i forhold til hvilke elementer der afviger for standarden af scrum arbejde 
