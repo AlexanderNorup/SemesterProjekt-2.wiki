@@ -39,3 +39,9 @@ Efter dette starter grupperne med deres spørgsmål
 * Vi snakkede derefter om hvad vi skal lave fremadrettet og Henrik kigger derved på vores kravsspecifikation og hvad vi kan arbejde vider på derudover skal vi også have lavet 2 detaljerede brugsmønstermodeller 
 * Der bliver kigget på en ”Bedre” version af MoSCoW så vi kunne forbedre den vi har lavet
 * Til sidst bliver der nævnt at vi skal huske at lave et referat af TV 2 mødet
+
+# Opnået
+### Tirsdag
+
+
+### Fredag
