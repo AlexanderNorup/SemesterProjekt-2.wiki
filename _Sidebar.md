@@ -1,4 +1,5 @@
 # Logbog
+Template [(Template)](https://github.com/AlexanderNorup/SemesterProjekt-2/wiki/Logbog-Skabelon)
 * [Uge 5](https://github.com/AlexanderNorup/SemesterProjekt-2/wiki/Uge-5---Logbog)
 * [Uge 6](https://github.com/AlexanderNorup/SemesterProjekt-2/wiki/Uge-6-Logbog)
 * [Uge 7](https://github.com/AlexanderNorup/SemesterProjekt-2/wiki/Uge-7-Logbog)
