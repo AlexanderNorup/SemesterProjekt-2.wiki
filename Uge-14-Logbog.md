@@ -26,11 +26,8 @@ For at finde programmet kører man gennem listen af producenter og se om program
 
 Ellers synes Henrik det ser fint nok ud og at det giver god mening
 
-# Til i dag
-Få brugsmønstrediagrammer færdiggjort, verb noun, kontrakter osv.
-
-
 # Opnået
+Få brugsmønstrediagrammer færdiggjort, verb noun, kontrakter osv.
 
 # Til næste gang
 
