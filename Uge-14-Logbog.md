@@ -27,8 +27,11 @@ For at finde programmet kører man gennem listen af producenter og se om program
 Ellers synes Henrik det ser fint nok ud og at det giver god mening
 
 # Opnået
-Få brugsmønstrediagrammer færdiggjort, verb noun, kontrakter osv.
+Der er blevet færdiggjort den "dynamiske analyse". Hvilket vil sige der er blevet lavet "system interaction" sekvensdiagrammer for alle brugsmønstrene. Derefter er der blevet oprettet "system operation" contracts for alle disse sekvensdiagrammer.
+Dernæst er der blevet lavet et "system operation" sekvensdiagram som viser brugsmønster realiseringen i dybde.
+Til sidst er klassediagrammet blevet opdateret således at der nu er metoder og lignende på.
 
 # Til næste gang
+Næste gang går vi i gang med at kode på projektet.
 
 # Spørgsmål til vejleder
