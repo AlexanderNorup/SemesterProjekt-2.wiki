@@ -24,4 +24,6 @@ Vi er delt os op i tre grupper og har implementeret persistence lag, og presenta
 # Til næste gang
 Vi har klasse seminar hvor vi skal presæntere vores kode for første iteration.
 
+Gruppen møder også i morgen for qat færdiggøre presæntations laget, og andet der mangler at laves til næste uges møde.
+
 # Spørgsmål til vejleder
