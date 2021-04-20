@@ -20,7 +20,8 @@ Database:
 Næste uge får vi feedback for vores inceptionsdokument for cirka et kvarter efter seminaret.
 
 # Opnået
-
+Vi er delt os op i tre grupper og har implementeret persistence lag, og presentations lag idag. 
 # Til næste gang
+Vi har klasse seminar hvor vi skal presæntere vores kode for første iteration.
 
 # Spørgsmål til vejleder
