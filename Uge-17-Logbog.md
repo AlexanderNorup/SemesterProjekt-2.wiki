@@ -20,6 +20,11 @@ Vi har vist kode, MoSCoW, og fået feedback på vores projekt.
 * Gem når vi har lukker programmet i stedet for at lige så snart vi laver redigeringen.
 * flere aktør? der skal godkende vores kredits.
 * Opdater brugsmønstre. Da vi måske ikke har alle Use Cases med.
+* Analyse ændrer sig ikke, behold som det er
+* Rapport skal afspejle det færdige produkt
+* Diagrammer der viser hvordan systemet skal se ud, skal være opdateret
+* Kunne skrive et afsnit og have dem i bilag og refere til dem.
+* Men ikke noget der skal tælle i rapporten, ment fint at skrive der har været ændringer
 
 Snak om kode med vejleder:
 
