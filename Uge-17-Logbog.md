@@ -16,10 +16,10 @@ Midtvejsseminar, fremlæggelse af vores projekt.
 Vi har vist kode, MoSCoW, og fået feedback på vores projekt.
 # Feedback: 
 
-Cache istedet for at bygge videre på vores JSon hele tiden, da det kræver mange ram.
-Gem når vi har lukker programmet i stedet for at lige så snart vi laver redigeringen.
-flere aktør? der skal godkende vores kredits.
-Opdater brugsmønstre. Da vi måske ikke har alle Use Cases med.
+* Cache istedet for at bygge videre på vores JSon hele tiden, da det kræver mange ram.
+* Gem når vi har lukker programmet i stedet for at lige så snart vi laver redigeringen.
+* flere aktør? der skal godkende vores kredits.
+* Opdater brugsmønstre. Da vi måske ikke har alle Use Cases med.
 
 Snak om kode med vejleder:
 
