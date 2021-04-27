@@ -26,7 +26,19 @@ Vi har vist kode, MoSCoW, og fået feedback på vores projekt.
 * Kunne skrive et afsnit og have dem i bilag og refere til dem.
 * Men ikke noget der skal tælle i rapporten, ment fint at skrive der har været ændringer
 
-Snak om kode med vejleder:
+# Snak om kode med vejleder:
+
+* Dependency injection
+* Interfaces i persistencelag (no no)
+* 
+
+# Feedback på inceptions:
+
+* Opdater aktør
+* brugsmønster U02 -> hovedhændelsesforløb, virker som separate brugsmønstre
+* Scrum & UP. skulle have været flere ligheder mellem artefakterne.
+* Ellers godt inceptionsdokument. 
+* 12 INCEPTIONSDOKUMENT! Iskoldt venner! 5000 fadøl på min regning
 
 # Til næste gang
 # Spørgsmål til vejleder
