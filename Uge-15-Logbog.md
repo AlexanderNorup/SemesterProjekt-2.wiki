@@ -5,7 +5,7 @@
 * [Victor Andreas Boye](https://github.com/VictorABoye)
 * [Lars Andersson](https://github.com/DoofenshmirtzX)
 
-Syg:
+Fraværende:
 * [Mathias André Kragelund Hansen](https://github.com/MathiasHansen95)
 
 # Resumé af (eventuelt) vejledermøde
