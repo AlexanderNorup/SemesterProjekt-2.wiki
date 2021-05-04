@@ -9,7 +9,7 @@
 # Resumé af (eventuelt) vejledermøde
 Aflevering efter iteration #1:
 
-Vi skal bare sætte den ind som afleveret late, lige meget at den
+Vi skal bare sætte den ind som afleveret late
 
 
 De vil gerne have et stort UML-diagram med alle klasser (GUI+Domæne+Persistens). Det skal være et stort et man kan se nede i bilag.
