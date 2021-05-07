@@ -25,4 +25,4 @@ Han synes det ser godt ud med vores Azure DevOps mht. sprints og backlog.
 # Til næste gang
 
 # Spørgsmål til vejleder
-
+Der var snak om til midtvejsseminaret at der muligvis skal være en moderator til at at godkende credits. Det har vi valgt ikke at gøre. Skal det stadig være med på vores brugsmønsterdiagram? (Vedhæft filen)
