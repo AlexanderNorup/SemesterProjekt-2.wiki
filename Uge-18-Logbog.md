@@ -25,4 +25,8 @@ Han synes det ser godt ud med vores Azure DevOps mht. sprints og backlog.
 # Til næste gang
 
 # Spørgsmål til vejleder
-Der var snak om til midtvejsseminaret at der muligvis skal være en moderator til at at godkende credits. Det har vi valgt ikke at gøre. Skal det stadig være med på vores brugsmønsterdiagram? (Vedhæft filen)
+Der var snak om til midtvejsseminaret at der muligvis skal være en moderator til at at godkende credits. Det har vi valgt ikke at gøre. Skal det stadig være med på vores brugsmønsterdiagram? (Vedhæft brugsmønsterdiagram)
+
+Hvordan og hvorledes med at vise 3-lags-arkitekturen i UML. Skal pilen pege ned på interfacet der bliver oprettet en instans af eller, skal den pege på pakken? (Vedhæft udklip fra præsentationslag uml der viser det)
+
+Hvordan skal vi vise Controllers i UML, vil du have alle deres FXML attributter med? (JFXButton, osv.) eller er det fint som det er nu? Og skal der tilføjes en forbindelse til vores Singleton da det er den der står for at skifte mellem controllersne? (Vedhæft udklip fra præsentationslag som viser singleton og controllers)
