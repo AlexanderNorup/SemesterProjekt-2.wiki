@@ -35,3 +35,7 @@ Der var snak om til midtvejsseminaret at der muligvis skal være en moderator ti
 Hvordan og hvorledes med at vise 3-lags-arkitekturen i UML. Skal pilen pege ned på interfacet der bliver oprettet en instans af eller, skal den pege på pakken? (Vedhæft udklip fra præsentationslag uml der viser det)
 
 Hvordan skal vi vise Controllers i UML, vil du have alle deres FXML attributter med? (JFXButton, osv.) eller er det fint som det er nu? Og skal der tilføjes en forbindelse til vores Singleton da det er den der står for at skifte mellem controllersne? (Vedhæft udklip fra præsentationslag som viser singleton og controllers)
+
+Skal vi for hver sprint beskrive vores fremgangsmåde i detaljer, eller er det nok med et enkelt eksempel fra DevOps, med en kort beskrivelse om hvordan vi har gjort?
+
+Vores Database lærer snakkede om at lave et SQL Create script, er det også noget du gerne vil have? 
