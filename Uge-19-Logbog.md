@@ -17,11 +17,12 @@
 * Fint med overordnet beskrivelse af planlægning
 
 # Opnået
-* Sprint review af Sprint 4, hvor hver forklaarte hurtigt hvad de har lavet i de sidste 2 uger. 
+* Sprint review af Sprint 4, hvor hver forklarte hurtigt hvad de har lavet i de sidste 2 uger. 
 * Opdatering af Projekt backlog.
-* Forberedelse og start af Sprint 5.
+* Forberedelse og start af Sprint 5 - delegering af opgaver. 
 
 # Til næste gang
+* Opgavene i Sprint 5
 
 # Spørgsmål til vejleder
 
