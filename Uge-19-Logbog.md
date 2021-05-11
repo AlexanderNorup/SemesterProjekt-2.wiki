@@ -18,8 +18,8 @@
 
 # Opnået
 * Sprint review af Sprint 4, hvor hver forklaarte hurtigt hvad de har lavet i de sidste 2 uger. 
-* Opdatering af Projekt backlog
-* Forberedelse of start af Sprint 5
+* Opdatering af Projekt backlog.
+* Forberedelse og start af Sprint 5.
 
 # Til næste gang
 
