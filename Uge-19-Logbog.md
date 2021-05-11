@@ -6,7 +6,7 @@
 * [Lars Andersson](https://github.com/DoofenshmirtzX)
 * [Victor Andreas Boye](https://github.com/VictorABoye)
 
-# Resumé af (eventuelt) vejledermøde
+# Resumé af vejledermøde
 > Der var snak om til midtvejsseminaret at der muligvis skal være en moderator til at godkende credits. Det har vi jo som bekendt ikke valgt at gøre. Skal det stadig være med på vores brugsmønsterdiagram? Og/eller er det noget vi burde få implementeret i så fald? 
 * Vi skulle have den med i vores brugsmønsterdiagram, men vi kan afgrænse det fra systemet. 
 > Hvordan og hvorledes med at vise 3-lags-arkitekturen i UML. Hvis der er tale om at f.eks. noget i præsentationslaget skal bruge fra domænelaget, skal pilen så pege ned på interfacet der bliver oprettet en instans af eller, skal den pege ned på pakken for domænelaget? 
