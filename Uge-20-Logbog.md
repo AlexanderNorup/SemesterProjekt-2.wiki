@@ -21,3 +21,4 @@ Ikke så meget nyt da der ikke var nogen spørgsmål fra sidste uge og der prim�
 Færdigør sprint 6.
 
 # Spørgsmål til vejleder
+* De der kontrakter. De har et metode-navn i toppen. Skal det være et metode navn, og in such case, så tænker jeg vel det skal stemme overens med en "rigtig metode" i koden.
