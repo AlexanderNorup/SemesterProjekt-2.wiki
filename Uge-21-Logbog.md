@@ -11,6 +11,6 @@
 # Opnået
 
 # Til næste gang
-
+VI ER DONE TIL NÆSTE GANG! 😀🍻
 # Spørgsmål til vejleder
 
