@@ -1,1 +1,1 @@
-@alexandernorup
+[Alexander Vinding Nørup](https://github.com/AlexanderNorup) 
