@@ -7,8 +7,12 @@
 * [Victor Andreas Boye](https://github.com/VictorABoye)
 
 # Resumé af (eventuelt) vejledermøde
+Det er sidste gang.
+Forbered jer godt.
+Held og løkke.
 
 # Opnået
+Alle afsnit af rapporten er skrevet færdig, og koden er helt færdig.
 
 # Til næste gang
 VI ER DONE TIL NÆSTE GANG! 😀🍻
